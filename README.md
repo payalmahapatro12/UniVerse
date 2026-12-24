@@ -18,6 +18,9 @@ Core features
 - Interactive campus navigation.
 - Centralized campus announcements and services.
 - Role-oriented user experiences.
+
+<img width="740" height="337" alt="image" src="https://github.com/user-attachments/assets/3d5c1b69-1918-446a-93ce-77db4709f4ed" />
+
 Project objective
 
 To create a connected, accessible, and intuitive campus experience that reduces information fragmentation and makes university life easier to navigate.
